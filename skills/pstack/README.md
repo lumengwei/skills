@@ -1,0 +1,66 @@
+# pstack skills
+
+Imported from [cursor/plugins at af458a9b16](https://github.com/cursor/plugins/tree/af458a9b16b38f5777f6961c27cd628910380dfa/pstack/skills). See the [MIT license](LICENSE).
+
+This optional collection sits outside the default Matt Pocock plugin. Start with [poteto-help](poteto-help/SKILL.md). The original TDD and teaching skills are available here as `pstack-tdd` and `pstack-teach` to avoid name collisions. Some workflows require Cursor agents, commands or plugins that are not bundled here.
+
+- [architect](architect/SKILL.md) Sketch types, signatures, and module structure before code, then stay in the loop while implementation fills in.
+- [arena](arena/SKILL.md) Spawn N parallel candidates at the same task, pick a base, graft the strongest parts of the losers into it.
+- [automate-me](automate-me/SKILL.md) Capture a personal workflow in a reusable mode skill.
+- [benchmark-checklist](benchmark-checklist/SKILL.md) Check benchmark limits, tuning and repeatability.
+- [blast-radius](blast-radius/SKILL.md) Trace the downstream effects of a proposed change.
+- [bro](bro/SKILL.md) Restate the last message in plain human language, with no jargon.
+- [correct](correct/SKILL.md) Find the mistakes agents keep repeating in this repo and make each one impossible.
+- [create-formal-verification-skill](create-formal-verification-skill/SKILL.md) Build a project-specific formal verification skill.
+- [create-verification-skill](create-verification-skill/SKILL.md) Build an end-to-end verification skill for an app.
+- [figure-it-out](figure-it-out/SKILL.md) Plan large tasks that need a custom workflow.
+- [how](how/SKILL.md) Trace runtime behavior and module ownership.
+- [in-your-own-words](in-your-own-words/SKILL.md) Restate in your own words what you think the user's goals are and what problem they're trying to solve.
+- [interrogate](interrogate/SKILL.md) Challenge a proposal through independent reviews.
+- [ketchup](ketchup/SKILL.md) Catch the user up on what changed in this chat since their last message, in plain words and small visuals.
+- [ketchup-video](ketchup-video/SKILL.md) Summarize session changes in a short subtitled video.
+- [maintain-formal-verification-skill](maintain-formal-verification-skill/SKILL.md) Update formal verification as the project evolves.
+- [maintain-verification-skill](maintain-verification-skill/SKILL.md) Check application coverage and repair stale verification steps.
+- [make-bot-ui](make-bot-ui/SKILL.md) Build an interactive interface that can wake an agent.
+- [no-comments](no-comments/SKILL.md) Spawn Comment Sicko, fix accepted findings, and offer encodings for claimed constraints.
+- [no-prose](no-prose/SKILL.md) Replace prose instructions with enforceable checks.
+- [poteto-help](poteto-help/SKILL.md) Guides users through pstack setup, /poteto-mode, and picking the skill, playbook, or principle for a task.
+- [poteto-mode](poteto-mode/SKILL.md) poteto's agent style for concise, detailed responses, deliberate subagents, unslopped prose, simple code, and verified work.
+- [principle-attack-the-premise](principle-attack-the-premise/SKILL.md) Apply when two or more fixes that share one premise have failed the same gate.
+- [principle-boundary-discipline](principle-boundary-discipline/SKILL.md) Apply when wiring validation, error handling, or framework adapters.
+- [principle-build-the-lever](principle-build-the-lever/SKILL.md) Apply to any non-trivial work, not just bulk work: edits, migrations, analyses, checks.
+- [principle-encode-lessons-in-structure](principle-encode-lessons-in-structure/SKILL.md) Apply when you catch yourself writing the same instruction a second time, or notice a recurring correction.
+- [principle-exhaust-the-design-space](principle-exhaust-the-design-space/SKILL.md) Apply when facing a novel UI interaction or architectural decision with no precedent in the codebase.
+- [principle-experience-first](principle-experience-first/SKILL.md) Apply when product, UX, or feature-scope tradeoffs come up.
+- [principle-explain-the-number](principle-explain-the-number/SKILL.md) Document the evidence behind thresholds and constants.
+- [principle-fix-root-causes](principle-fix-root-causes/SKILL.md) Apply when debugging.
+- [principle-foundational-thinking](principle-foundational-thinking/SKILL.md) Define shared data and core types before implementation.
+- [principle-guard-the-context-window](principle-guard-the-context-window/SKILL.md) Apply when context is filling up: large outputs, long files, repeated reads, fan-out planning.
+- [principle-laziness-protocol](principle-laziness-protocol/SKILL.md) Apply when refactoring, evaluating diff size, or tempted to add abstractions, layers, or signal threading.
+- [principle-make-operations-idempotent](principle-make-operations-idempotent/SKILL.md) Apply when designing commands, lifecycle steps, or processing loops that run amid crashes, restarts, and retries.
+- [principle-migrate-callers-then-delete-legacy-apis](principle-migrate-callers-then-delete-legacy-apis/SKILL.md) Apply when introducing a new internal API while old callers still exist.
+- [principle-minimize-reader-load](principle-minimize-reader-load/SKILL.md) Apply when reviewing or shaping code that's hard to trace.
+- [principle-model-the-domain](principle-model-the-domain/SKILL.md) Apply when writing stateful logic, or when code branches a lot or repeats a shape assumption across files.
+- [principle-never-block-on-the-human](principle-never-block-on-the-human/SKILL.md) Apply when tempted to ask 'should I do X?' on reversible work.
+- [principle-outcome-oriented-execution](principle-outcome-oriented-execution/SKILL.md) Apply during planned rewrites and migrations with explicit phase boundaries.
+- [principle-prove-it-works](principle-prove-it-works/SKILL.md) Apply after completing a task, before declaring done.
+- [principle-redesign-from-first-principles](principle-redesign-from-first-principles/SKILL.md) Apply when integrating a new requirement into an existing design.
+- [principle-separate-before-serializing-shared-state](principle-separate-before-serializing-shared-state/SKILL.md) Apply when concurrent actors might write to the same file, branch, key, or state object.
+- [principle-sequence-verifiable-units](principle-sequence-verifiable-units/SKILL.md) Apply to multi-step work (sweeps, migrations, runs of similar edits) and to how you stack commits and PRs.
+- [principle-subtract-before-you-add](principle-subtract-before-you-add/SKILL.md) Apply when sequencing an addition, refactor, or rewrite.
+- [principle-test-behavior-not-implementation](principle-test-behavior-not-implementation/SKILL.md) Apply when you write, change, or keep a test.
+- [principle-type-system-discipline](principle-type-system-discipline/SKILL.md) Apply when designing types, reviewing a function signature, or writing code in any statically-typed language.
+- [recall](recall/SKILL.md) Reconstruct recent work from chat history and current state.
+- [reflect](reflect/SKILL.md) Mine the active transcript for durable learnings and route each to a concrete edit on an existing skill.
+- [reframe](reframe/SKILL.md) Find precise domain terms for the problem at hand.
+- [setup-pstack](setup-pstack/SKILL.md) Configure which models pstack uses per role and at what reasoning budget.
+- [sharpen](sharpen/SKILL.md) Make a task deeper, not bigger, then rewrite the prompt.
+- [show-me-your-work](show-me-your-work/SKILL.md) Record decisions and evidence during long tasks.
+- [statechart](statechart/SKILL.md) Check a TLA+ model with TLC or a Lean 4 proof and draw it as Mermaid.
+- [swarm](swarm/SKILL.md) Fan out N parallel workers, drain them, and return one report.
+- [pstack-tdd](pstack-tdd/SKILL.md) Write a failing test first when explicitly requested.
+- [pstack-teach](pstack-teach/SKILL.md) Explain a body of work plainly so a person actually understands it.
+- [technical-writing](technical-writing/SKILL.md) Structure technical documentation for its intended audience.
+- [typescript-best-practices](typescript-best-practices/SKILL.md) TypeScript best practices.
+- [unslop](unslop/SKILL.md) Cut AI tells from any writing.
+- [why](why/SKILL.md) Use for 'why does X work this way', 'why we picked Y', design rationale, regressions, postmortems, or data-backed thresholds.

@@ -1,0 +1,5 @@
+interface:
+  display_name: Principle Foundational Thinking
+  short_description: Define shared data and core types before implementation
+policy:
+  allow_implicit_invocation: false

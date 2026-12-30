@@ -1,0 +1,5 @@
+interface:
+  display_name: Pstack TDD
+  short_description: Write a failing test first when explicitly requested
+policy:
+  allow_implicit_invocation: false

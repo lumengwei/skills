@@ -1,0 +1,5 @@
+interface:
+  display_name: Show Me Your Work
+  short_description: Record decisions and evidence during long tasks
+policy:
+  allow_implicit_invocation: false

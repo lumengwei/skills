@@ -95,3 +95,7 @@ Off the main flow entirely.
 ## Precondition
 
 **`/setup-matt-pocock-skills`**: run before your first engineering flow to configure the issue tracker, triage labels, and doc layout the other skills assume. Custom issue trackers also work.
+
+## Optional pstack collection
+
+For the separate [pstack collection](../../pstack/README.md), start with `/poteto-help` to choose a workflow or `/poteto-mode` for guided development. Its `/pstack-tdd` and `/pstack-teach` are distinct from this collection’s `/tdd` and `/teach`. These skills require a separate installation.

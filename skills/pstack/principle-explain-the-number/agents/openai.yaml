@@ -1,0 +1,5 @@
+interface:
+  display_name: Principle Explain The Number
+  short_description: Document the evidence behind thresholds and constants
+policy:
+  allow_implicit_invocation: false

@@ -1,0 +1,5 @@
+interface:
+  display_name: Figure It Out
+  short_description: Plan large tasks that need a custom workflow
+policy:
+  allow_implicit_invocation: false

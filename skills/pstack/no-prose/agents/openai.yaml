@@ -1,0 +1,5 @@
+interface:
+  display_name: No Prose
+  short_description: Replace prose instructions with enforceable checks
+policy:
+  allow_implicit_invocation: false

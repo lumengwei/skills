@@ -1,0 +1,5 @@
+interface:
+  display_name: Interrogate
+  short_description: Challenge a proposal through independent reviews
+policy:
+  allow_implicit_invocation: false
