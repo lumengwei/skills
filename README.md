@@ -8,21 +8,47 @@
   </a>
 </p>
 
-# Skills For Real Engineers
+# Engineering, productivity and pstack skills
 
-[![skills.sh](https://skills.sh/b/mattpocock/skills)](https://skills.sh/mattpocock/skills)
+This fork combines [Matt Pocock’s skills](https://github.com/mattpocock/skills) with [Cursor’s pstack collection](https://github.com/cursor/plugins/tree/main/pstack/skills). You can install either collection or use both.
 
-My agent skills that I use every day to do real engineering - not vibe coding.
+| Collection | Skills | Installation |
+| --- | ---: | --- |
+| [Engineering](./skills/engineering/README.md) | 20 | [Matt Pocock plugin](#install-matt-pococks-skills) |
+| [Productivity](./skills/productivity/README.md) | 7 | [Matt Pocock plugin](#install-matt-pococks-skills) |
+| [pstack](./skills/pstack/README.md) | 60 | [Install separately from this fork](#install-pstack-in-codex) |
 
-Developing real applications is hard. Approaches like GSD, BMAD, and Spec-Kit try to help by owning the process. But while doing so, they take away your control and make bugs in the process hard to resolve.
+<details>
+<summary>Check the counts from the repository root</summary>
 
-These skills are designed to be small, easy to adapt, and composable. They work with any model. They're based on decades of engineering experience. Hack around with them. Make them your own. Enjoy.
+```sh
+find skills/engineering skills/productivity skills/pstack -name SKILL.md | cut -d/ -f2 | sort | uniq -c
+```
 
-If you want to keep up with changes to these skills, and any new ones I create, you can join ~60,000 other devs on my newsletter:
+</details>
 
-[Sign Up To The Newsletter](https://www.aihero.dev/s/skills-newsletter)
+## Install pstack in Codex
 
-## Installation (30-second setup)
+Paste this request into Codex to install the collection from this fork.
+
+> Install all 60 skill directories from https://github.com/lumengwei/skills/tree/main/skills/pstack into my personal Codex skills directory. Keep each directory’s supporting files. Back up any matching skills before updating them and leave unrelated skills untouched.
+
+For a manual install, copy the individual skill directories under [skills/pstack](./skills/pstack/) into `$CODEX_HOME/skills` (default `~/.codex/skills`). For example, the help file should end up at `~/.codex/skills/poteto-help/SKILL.md`.
+
+Start with [poteto-help](./skills/pstack/poteto-help/SKILL.md) to choose a workflow, or ask [poteto-mode](./skills/pstack/poteto-mode/SKILL.md) to guide a task. Some workflows depend on Cursor-specific agents or plugins. Automatic task routing across collections and per-reply skill reports require separate local configuration.
+
+Two pstack skills have distinct names so both collections can coexist.
+
+| Task | Matt Pocock | pstack |
+| --- | --- | --- |
+| Test-driven development | [tdd](./skills/engineering/tdd/SKILL.md) | [pstack-tdd](./skills/pstack/pstack-tdd/SKILL.md) |
+| Teaching | [teach](./skills/productivity/teach/SKILL.md) | [pstack-teach](./skills/pstack/pstack-teach/SKILL.md) |
+
+See the [pstack index](./skills/pstack/README.md) for the full list, source revision and [license](./skills/pstack/LICENSE).
+
+## Install Matt Pocock's skills
+
+The following instructions use [Matt Pocock’s upstream repository](https://github.com/mattpocock/skills). They cover engineering and productivity only.
 
 A plugin updates itself. [skills.sh](https://skills.sh/mattpocock/skills) copies editable files into your project, and you update them by hand. Pick one per agent, because installing both gives you every skill twice.
 
@@ -115,6 +141,8 @@ In your agent, run it once per repo. It will:
 ### 3. Bam - you're ready to go.
 
 ## Why These Skills Exist
+
+The following notes and reference are from [Matt Pocock](https://github.com/mattpocock/skills). [Subscribe to his newsletter](https://www.aihero.dev/s/skills-newsletter).
 
 I built these skills as a way to fix common failure modes I see with Claude Code, Codex, and other coding agents.
 
